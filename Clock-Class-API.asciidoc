@@ -1,0 +1,1 @@
+- GetDeltaTime(): Gets the time difference in seconds since the last update.
