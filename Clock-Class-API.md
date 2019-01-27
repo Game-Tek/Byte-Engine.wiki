@@ -5,9 +5,9 @@ Game Studio provides a system to query different time related variables, such as
 #### Time
 `struct Time`\
 Contains:
-* `uint16` Hour;
-* `uint16` Minute;
-* `uint16` Second;
+* `uint8` Hour;
+* `uint8` Minute;
+* `uint8` Second;
 
 #### Days
 `enum Days`\
@@ -38,30 +38,30 @@ Contains:
 
 ## Methods
 ### Game Time
-`Clock::GetDeltaTime()`\
+`float Clock::GetDeltaTime()`\
 Returns the time difference in seconds since the last game update (tick).
 
-`Clock::GetGameDeltaTime()`\
+`float Clock::GetGameDeltaTime()`\
 Returns the DeltaTime but adjusted for time dilation. If you want your game to run at a different speed than real life you can set the time dilation.
 
-`Clock::GetElapsedTime()`\
+`float Clock::GetElapsedTime()`\
 Returns the elapsed real time since the application launched, can be thinked of as the sum of all past DeltaTimes.
 
-`Clock::GetElapsedGameTime()`\
+`float Clock::GetElapsedGameTime()`\
 Returns the elapsed game time since the application launched, can be thinked of as the sum of all past GameDeltaTimes.
 
 ### Real Time
-`Clock::GetYear()`\
+`uint16 Clock::GetYear()`\
 Returns the current local year of the computer.
 
-`Clock::GetMonth()`\
+`Months Clock::GetMonth()`\
 Returns the current local month of the computer.
 
-`Clock::GetDayOfMonth()`\
+`uint8 Clock::GetDayOfMonth()`\
 Returns the current local month of the computer.
 
-`Clock::GetDayOfWeek()`\
+`Days Clock::GetDayOfWeek()`\
 Returns the current local day of the week.
 
-`Clock::GetTime()`\
+`Time Clock::GetTime()`\
 Returns the current local time of the computer.
