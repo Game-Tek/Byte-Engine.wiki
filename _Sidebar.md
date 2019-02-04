@@ -1,5 +1,5 @@
 * [Home](https://github.com/Game-Tek/Game-Studio-Engine/wiki)
-  * [Classes](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Classes)
+  * Classes
     * [Math](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Math)
       * [Vector](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Vector)
         * [Vector2](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Vector2)
