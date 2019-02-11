@@ -1,3 +1,3 @@
-Welcome to the Game Studio wiki!
+Welcome to the Game Studio Wiki!
 
-Here I will write notes on what should be done for now.
+To start off you may want to start reading here: [Creating a Game Studio Application](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Creating-a-Game-Studio-application)
