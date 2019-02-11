@@ -8,7 +8,7 @@ Here we won't show you the steps to create a new project inside your IDE, you mi
 
 `#include <GameStudio.h>`\
 \
-`class MyGEApplication : public Application`\
+`class MyGEApplication : public GS::Application`\
 `{`\
 `};`
 
@@ -16,7 +16,7 @@ Here we won't show you the steps to create a new project inside your IDE, you mi
 
 `#include <GameStudio.h>`\
 \
-`class MyGEApplication : public Application`\
+`class MyGEApplication : public GS::Application`\
 `{`\
 `MyGEApplication();`\
 `~MyGEApplication();`\
@@ -54,7 +54,7 @@ Here's the complete code for this tutorial:
 
 `#include <GameStudio.h>`\
 \
-`class MyGEApplication : public Application`\
+`class MyGEApplication : public GS::Application`\
 `{`\
 `MyGEApplication();`\
 `~MyGEApplication();`\
