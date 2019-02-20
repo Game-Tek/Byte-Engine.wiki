@@ -9,3 +9,5 @@
       * [Array](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Array)
         * [SArray](https://github.com/Game-Tek/Game-Studio-Engine/wiki/SArray)
         * [DArray](https://github.com/Game-Tek/Game-Studio-Engine/wiki/DArray)
+* [Tutorials](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Tutorials)
+  * [Using Input](https://github.com/Game-Tek/Game-Studio-Engine/wiki/UsingInputInGameStudio)
