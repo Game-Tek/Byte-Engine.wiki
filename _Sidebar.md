@@ -1,7 +1,7 @@
 * [Home](https://github.com/Game-Tek/Game-Studio-Engine/wiki)
   * API
-    * [Math]
-      * [Vectors]
+    * Math
+      * Vectors
         * [Vector2](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Vector2)
         * [Vector3](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Vector3)
         * [Vector4](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Vector4)
