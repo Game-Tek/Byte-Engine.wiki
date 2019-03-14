@@ -62,14 +62,16 @@ Here's the complete code for this tutorial:
 
 `.cpp` file:
 
-`#include "MyGEApplication.h"`\
+`#include "MyGEApplication.h"`
 
 `MyGEApplication()`\
 `{`\
 `}`\
+
 `~MyGEApplication()`\
 `{`\
 `}`\
+
 `GS::Application * GS::CreateApplication()`\
 `{`\
 `return new MyGEApplication();`\
