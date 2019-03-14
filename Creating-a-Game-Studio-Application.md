@@ -66,11 +66,11 @@ Here's the complete code for this tutorial:
 
 `MyGEApplication()`\
 `{`\
-`}`\
+`}`
 
 `~MyGEApplication()`\
 `{`\
-`}`\
+`}`
 
 `GS::Application * GS::CreateApplication()`\
 `{`\
