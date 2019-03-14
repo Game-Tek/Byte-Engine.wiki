@@ -4,7 +4,7 @@ To start using the Game Studio Engine in your application you will want to creat
 Here we won't show you the steps to create a new project inside your IDE, you might figure that out yourself.
 
 ## Steps
-1. Create a new class, here we'll name it **"MyGEApplication"**. Include in your header, the file **"GameStudio.h"**. Then make your class inherit from `Application`
+1. Create a new class, here we'll name it **"MyGEApplication"**. Include in your header, the file **"GameStudio.h"**. Then make your class inherit from `GS::Application`
 
 `#include <GameStudio.h>`\
 \
