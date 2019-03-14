@@ -39,7 +39,7 @@ Here you may add any additional functionality that you want in your application.
 
 `GS::Application * GS::CreateApplication()`\
 `{`\
-`return new MyGEApplication();`\
+`    return new MyGEApplication();`\
 `}`
 
 ### **That's it!**
