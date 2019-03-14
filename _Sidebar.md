@@ -19,5 +19,6 @@
       * [String](https://github.com/Game-Tek/Game-Studio-Engine/wiki/String)
       * [Id](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Id)
 * [Tutorials](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Tutorials)
+  * [Getting Started](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Creating-a-Game-Studio-Application)
   * [Using Input](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Using-Input-in-Game-Studio)
   * [Using the Event System](https://github.com/Game-Tek/Game-Studio-Engine/wiki/Event-Dispatcher)
