@@ -12,3 +12,5 @@
 * `int64` = `long`
 * `uint_64` = `unsigned long long`
 * `int_64` = `long long`
+
+* If `GS_PRECISION_DOUBLE` is defined `real` will be defined as `double`, else as `float`.
