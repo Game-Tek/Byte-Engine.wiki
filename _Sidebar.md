@@ -2,5 +2,6 @@
   - Project ⚙️
     - [Design Principles](https://github.com/Game-Tek/Byte-Engine/wiki/Design-Principles) 📏
   - [Tutorials](https://github.com/Game-Tek/Byte-Engine/wiki/Tutorials) ❔
+    - [Getting Started](https://github.com/Game-Tek/Byte-Engine/wiki/Getting-Started) 🏃 
     - [Creating an Application](https://github.com/Game-Tek/Byte-Engine/wiki/Creating-an-Application) 💻
     - [Using Input](https://github.com/Game-Tek/Byte-Engine/wiki/Using-Input) 🖱️ 🎮 
